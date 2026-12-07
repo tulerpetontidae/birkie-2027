@@ -1,6 +1,6 @@
 {
-  "stamp": "2026-11-10T22:30",
-  "through": "10 Nov 2026",
+  "stamp": "2026-12-05T16:40",
+  "through": "5 Dec 2026",
   "weeks": {
     "1": { "aer": 227, "vert": 577, "strength": 3, "ski": 0, "thr": 1, "vo2": 0, "speed": 1, "long": 0, "cont": 0 },
     "2": { "aer": 666, "vert": 1200, "strength": 1, "ski": 0, "thr": 0, "vo2": 0, "speed": 1, "long": 1, "cont": 1 },
@@ -17,10 +17,29 @@
     "13": { "aer": 152, "vert": 588, "strength": 1, "ski": 0, "thr": 2, "vo2": 0, "speed": 0, "long": 1, "cont": 1 },
     "14": { "aer": 0, "vert": 0, "strength": 2, "ski": 0, "thr": 0, "vo2": 0, "speed": 0, "long": 0, "cont": 0 },
     "15": { "aer": 59, "vert": 38, "strength": 3, "ski": 0, "thr": 1, "vo2": 0, "speed": 0, "long": 0, "cont": 0 },
-    "16": { "aer": 69, "vert": 181, "strength": 1, "ski": 0, "thr": 1, "vo2": 1, "speed": 0, "long": 0, "cont": 0 }
+    "16": { "aer": 69, "vert": 181, "strength": 2, "ski": 0, "thr": 1, "vo2": 1, "speed": 0, "long": 0, "cont": 0 },
+    "17": { "aer": 95, "vert": 204, "strength": 3, "ski": 0, "thr": 1, "vo2": 0, "speed": 0, "long": 1, "cont": 1 },
+    "18": { "aer": 0, "vert": 0, "strength": 1, "ski": 0, "thr": 0, "vo2": 0, "speed": 0, "long": 0, "cont": 0 },
+    "19": { "aer": 246, "vert": 711, "strength": 2, "ski": 1, "thr": 1, "vo2": 0, "speed": 0, "long": 1, "cont": 0 }
   },
   "acts": {
+    "19": [
+      { "n": "First ski of the season", "d": "Sat 5 Dec", "t": "4h 6m · 36.5 km · 711 m · 158 bpm · Castle Pass · 1h 15m above 171, one wax stop between laps", "k": "ski" },
+      { "n": "Evening Rock Climb", "d": "Thu 3 Dec", "t": "1h 42m · effort 29 · two recordings, one session", "k": "str" },
+      { "n": "Evening Rock Climb", "d": "Tue 1 Dec", "t": "1h 54m · effort 59", "k": "str" }
+    ],
+    "18": [
+      { "n": "Afternoon Sail", "d": "Sat 28 Nov", "t": "2h 59m · effort 23 · not counted", "k": "skip" },
+      { "n": "Evening Rock Climb", "d": "Mon 23 Nov", "t": "1h 36m · effort 53", "k": "str" }
+    ],
+    "17": [
+      { "n": "Afternoon Rock Climb", "d": "Fri 20 Nov", "t": "1h 23m · effort 29", "k": "str" },
+      { "n": "Racoon trail", "d": "Fri 20 Nov", "t": "1h 35m · 15.0 km · 204 m · 166 bpm · San Francisco · steady, 41 min above 171", "k": "aer" },
+      { "n": "Evening Rock Climb", "d": "Wed 18 Nov", "t": "1h 30m · effort 58", "k": "str" },
+      { "n": "Evening Rock Climb", "d": "Mon 16 Nov", "t": "1h 30m · effort 26", "k": "str" }
+    ],
     "16": [
+      { "n": "Afternoon Rock Climb", "d": "Sat 14 Nov", "t": "1h 29m · effort 30", "k": "str" },
       { "n": "Hill repeats home", "d": "Tue 10 Nov", "t": "19m \u00b7 2.8 km \u00b7 80 m \u00b7 166 bpm \u00b7 hill repeats, 3 blocks above 177 (up to 1.5 min); with the run there, ~6 min, one threshold session", "k": "aer" },
       { "n": "Evening Rock Climb", "d": "Tue 10 Nov", "t": "1h 55m \u00b7 effort 41 \u00b7 top rope", "k": "str" },
       { "n": "Hill repeats to the gym", "d": "Tue 10 Nov", "t": "18m \u00b7 2.9 km \u00b7 77 m \u00b7 166 bpm \u00b7 hill repeats, 3 blocks above 177 (up to 1.7 min)", "k": "aer" },
@@ -41,6 +60,7 @@
     "13": [
       { "n": "Morning Sail", "d": "Sun 25 Oct", "t": "4h 51m \u00b7 effort 32 \u00b7 not counted", "k": "skip" },
       { "n": "Asymmetric spinnaker practice", "d": "Sat 24 Oct", "t": "3h 2m \u00b7 effort 28 \u00b7 not counted", "k": "skip" },
+      { "n": "Afternoon Sail", "d": "Thu 22 Oct", "t": "3h 16m · effort 21 · not counted", "k": "skip" },
       { "n": "Afternoon Run", "d": "Fri 23 Oct", "t": "36m \u00b7 6.0 km \u00b7 178 m \u00b7 169 bpm \u00b7 Stanford Dish \u00b7 6-min block above 177, fast downhill finish", "k": "aer" },
       { "n": "Evening Run", "d": "Wed 21 Oct", "t": "1h 56m \u00b7 15.8 km \u00b7 410 m \u00b7 166 bpm \u00b7 6-min climb above 177, up to 198", "k": "aer" },
       { "n": "Afternoon Rock Climb", "d": "Mon 19 Oct", "t": "1h 12m \u00b7 effort 19 \u00b7 light session", "k": "str" }
