@@ -1,6 +1,6 @@
 {
-  "stamp": "2026-12-05T16:40",
-  "through": "5 Dec 2026",
+  "stamp": "2026-12-14T00:31",
+  "through": "14 Dec 2026",
   "weeks": {
     "1": { "aer": 227, "vert": 577, "strength": 3, "ski": 0, "thr": 1, "vo2": 0, "speed": 1, "long": 0, "cont": 0 },
     "2": { "aer": 666, "vert": 1200, "strength": 1, "ski": 0, "thr": 0, "vo2": 0, "speed": 1, "long": 1, "cont": 1 },
@@ -20,9 +20,15 @@
     "16": { "aer": 69, "vert": 181, "strength": 2, "ski": 0, "thr": 1, "vo2": 1, "speed": 0, "long": 0, "cont": 0 },
     "17": { "aer": 95, "vert": 204, "strength": 3, "ski": 0, "thr": 1, "vo2": 0, "speed": 0, "long": 1, "cont": 1 },
     "18": { "aer": 0, "vert": 0, "strength": 1, "ski": 0, "thr": 0, "vo2": 0, "speed": 0, "long": 0, "cont": 0 },
-    "19": { "aer": 246, "vert": 711, "strength": 2, "ski": 1, "thr": 1, "vo2": 0, "speed": 0, "long": 1, "cont": 0 }
+    "19": { "aer": 246, "vert": 711, "strength": 2, "ski": 1, "thr": 1, "vo2": 0, "speed": 0, "long": 1, "cont": 0 },
+    "20": { "aer": 158, "vert": 420, "strength": 1, "ski": 1, "thr": 0, "vo2": 1, "speed": 0, "long": 0, "cont": 0 }
   },
   "acts": {
+    "20": [
+      { "n": "Afternoon Nordic Ski", "d": "Sun 13 Dec", "t": "1h 46m · 19.0 km · 254 m · Bear Valley · no heart rate recorded", "k": "ski" },
+      { "n": "Lunch Skate Nordic Ski", "d": "Sun 13 Dec", "t": "52m · 7.8 km · 166 m · 163 bpm · Bear Valley · hard, 20 min above 177 in blocks to 4 min, peak 196", "k": "ski" },
+      { "n": "Evening Rock Climb", "d": "Thu 10 Dec", "t": "1h 51m · effort 50", "k": "str" }
+    ],
     "19": [
       { "n": "First ski of the season", "d": "Sat 5 Dec", "t": "4h 6m · 36.5 km · 711 m · 158 bpm · Castle Pass · 1h 15m above 171, one wax stop between laps", "k": "ski" },
       { "n": "Evening Rock Climb", "d": "Thu 3 Dec", "t": "1h 42m · effort 29 · two recordings, one session", "k": "str" },
